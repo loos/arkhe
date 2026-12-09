@@ -27,23 +27,22 @@
 }
 
 
+// 以下の色指定は、親ブロックの「色 > ボタン」( .wp-elements-{id} .wp-block-button__link ) で上書きできるように、詳細度を 0,2,0 に抑える
+
 // デフォルトスタイル
-.wp-block-button:not(.is-style-outline) {
+:root :where(.wp-block-button:not(.is-style-outline)) .wp-block-button__link {
+	background-color: var(--ark-color--main);
 
-	.wp-block-button__link {
-		background-color: var(--ark-color--main);
-	}
-
-	.wp-block-button__link:not(.has-text-color) {
+	&:where(:not(.has-text-color)) {
 		color: #fff;
 	}
 }
 
 // アウトラインスタイル
-.wp-block-button.is-style-outline > .wp-block-button__link {
+:root :where(.wp-block-button.is-style-outline) > .wp-block-button__link {
 	border-width: 1px;
 
-	&:not(.has-text-color) {
+	&:where(:not(.has-text-color)) {
 		color: var(--ark-color--main);
 	}
 }
