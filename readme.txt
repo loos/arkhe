@@ -1,7 +1,7 @@
 === Arkhe ===
 Contributors: looswebstudio
-Stable tag: 3.14.0
-Tested up to: 7.1
+Stable tag: 3.15.0
+Tested up to: 7.2
 Requires at least: 6.8
 Requires PHP: 8.0
 License: GPLv3 or later
