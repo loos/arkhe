@@ -24,8 +24,9 @@ module.exports = [
 
 		rules: {
 			// webpack の alias（@js）を ESLint 側で解決できないため
-			'import/no-extraneous-dependencies': 'off',
 			'import/no-unresolved': 'off',
+			// @wordpress/* は WordPress 本体が提供し、package.json には入れないため
+			'import/no-extraneous-dependencies': 'off',
 
 			'@wordpress/no-unsafe-wp-apis': 'off',
 			'@wordpress/no-global-event-listener': 'off',
