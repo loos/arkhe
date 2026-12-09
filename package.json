@@ -16,6 +16,8 @@
 		"build:js:guten": "cross-env TYPE=guten npx webpack",
 		"watch:css": "nodemon --watch src -e scss -x \"npm run build:css\"",
 		"watch:js": "nodemon --watch src/js --ignore **/plugin/** --ignore **/admin/** -e js -x \"npm run build:js\"",
+		"lint:js": "wp-scripts lint-js src/js",
+		"lint:js:fix": "wp-scripts lint-js src/js --fix",
 		"lint:css": "stylelint \"src/scss/**/*.scss\"",
 		"lint:css:fix": "stylelint \"src/scss/**/*.scss\" --fix",
 		"lint:php": "vendor/bin/phpcs",

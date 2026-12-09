@@ -18,7 +18,7 @@ find . -name '.DS_Store' -type f -ls -delete
 cd ../
 
 # 不要なファイルを除いてzip化
-zip -r arkhe.zip arkhe -x "*/.*" "*/__*" "*bin*" "*node_modules*" "*vendor*" "*package.json" "*package-lock.json" "*composer.json" "*composer.lock" "*postcss.config.js" "*webpack.config*"
+zip -r arkhe.zip arkhe -x "*/.*" "*/__*" "*bin*" "*node_modules*" "*vendor*" "*package.json" "*package-lock.json" "*composer.json" "*composer.lock" "*postcss.config.js" "*webpack.config*" "*eslint.config*"
 
 # zipから不要なファイルを削除
 zip --delete arkhe.zip  "arkhe/.*" "arkhe/README.md" "arkhe/phpcs.xml" "arkhe/CLAUDE.md" "arkhe/AGENTS.md"
