@@ -43,9 +43,9 @@
 	}
 }
 
-// コアの .wp-block-tag-cloud a { margin-right: 5px } を打ち消し、タグ間の間隔を gap だけにする
+// コアの .wp-block-tag-cloud a { margin-right: 5px }（RTLでは margin-left）を打ち消し、タグ間の間隔を gap だけにする
 .wp-block-tag-cloud .tag-cloud-link {
-	margin-right: 0;
+	margin-inline: 0;
 }
 
 :where(.wp-block-tag-cloud.is-style-outline) .tag-cloud-link {
